@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Iglesia Bethel | San Pedro el Alto</title>
+  <meta name="description" content="Iglesia Bethel en San Pedro el Alto, San Felipe del Progreso, Estado de México.">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header id="header">
+    <a href="#inicio" class="logo">BETHEL</a>
+    <button id="menuBtn" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav id="menu">
+      <a href="#nosotros">Nosotros</a>
+      <a href="#actividades">Actividades</a>
+      <a href="#horarios">Horarios</a>
+      <a href="#galeria">Galería</a>
+      <a href="#visitanos">Visítanos</a>
+    </nav>
+  </header>
+
+  <section id="inicio" class="hero">
+    <div class="hero-content">
+      <p class="eyebrow">San Pedro el Alto · San Felipe del Progreso</p>
+      <h1>Iglesia Bethel</h1>
+      <p>Un lugar para adorar a Dios, crecer en su Palabra y vivir en familia.</p>
+      <a href="#visitanos" class="btn">Quiero visitarlos</a>
+      <a href="https://www.facebook.com/profile.php?id=100070097065990"
+         target="_blank" rel="noopener" class="btn btn-outline">Síguenos en Facebook</a>
+    </div>
+  </section>
+
+  <section id="nosotros" class="section reveal">
+    <h2>Bienvenido a casa</h2>
+    <p class="intro">
+      <strong>Bethel</strong> significa "Casa de Dios". Somos una comunidad cristiana
+      de San Pedro el Alto con las puertas abiertas para niños, jóvenes, adultos
+      y familias completas. No importa tu historia: aquí hay un lugar para ti.
+    </p>
+    <blockquote>"Ciertamente Jehová está en este lugar." <cite>Génesis 28:16 (RVR1909)</cite></blockquote>
+  </section>
+
+  <section id="actividades" class="section dark">
+    <h2>Lo que vivimos</h2>
+    <div class="cards">
+      <article class="card reveal">
+        <img src="img/alabanza.jpg" alt="Banda tocando en el escenario" loading="lazy">
+        <h3>Alabanza y adoración</h3>
+        <p>Música en vivo, voces e instrumentos para exaltar juntos a Dios.</p>
+      </article>
+      <article class="card reveal">
+        <img src="img/ensenanza.jpg" alt="Congregación escuchando la enseñanza" loading="lazy">
+        <h3>Enseñanza de la Palabra</h3>
+        <p>Abrimos la Biblia para aprender y aplicarla a la vida diaria.</p>
+      </article>
+      <article class="card reveal">
+        <img src="img/oracion.jpg" alt="Hermanos orando y abrazándose" loading="lazy">
+        <h3>Oración y ministración</h3>
+        <p>Oramos unos por otros, con consuelo, fe y compañía.</p>
+      </article>
+      <article class="card reveal">
+        <img src="img/familia.jpg" alt="Jóvenes y mujeres de la iglesia" loading="lazy">
+        <h3>Jóvenes y familias</h3>
+        <p>Espacios de convivencia, amistad y servicio para todas las edades.</p>
+      </article>
+      <article class="card reveal">
+        <img src="img/congregacion.jpg" alt="Reunión con cientos de asistentes" loading="lazy">
+        <h3>Eventos especiales</h3>
+        <p>Reuniones y celebraciones que congregan a la comunidad.</p>
+      </article>
+      <article class="card reveal">
+        <img src="img/adoracion.jpg" alt="Joven cantando con micrófono" loading="lazy">
+        <h3>Ministerio de música</h3>
+        <p>Personas que ponen sus talentos al servicio de Dios.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="horarios" class="section reveal">
+    <h2>Horarios de reunión</h2>
+    <ul class="schedule">
+      <li><span>Servicio dominical</span><strong>Por confirmar</strong></li>
+      <li><span>Reunión de oración</span><strong>Por confirmar</strong></li>
+      <li><span>Reunión de jóvenes</span><strong>Por confirmar</strong></li>
+    </ul>
+  </section>
+
+  <section id="galeria" class="section dark">
+    <h2>Galería</h2>
+    <div class="gallery">
+      <img src="img/alabanza.jpg" alt="Alabanza" loading="lazy">
+      <img src="img/congregacion.jpg" alt="Congregación" loading="lazy">
+      <img src="img/ensenanza.jpg" alt="Enseñanza" loading="lazy">
+      <img src="img/oracion.jpg" alt="Oración" loading="lazy">
+      <img src="img/familia.jpg" alt="Familia Bethel" loading="lazy">
+      <img src="img/adoracion.jpg" alt="Adoración" loading="lazy">
+    </div>
+  </section>
+
+  <section id="visitanos" class="section reveal">
+    <h2>Visítanos</h2>
+    <p class="intro">San Pedro el Alto, San Felipe del Progreso, Estado de México.</p>
+    <iframe title="Mapa de San Pedro el Alto" loading="lazy"
+      src="https://www.google.com/maps?q=San+Pedro+el+Alto,+San+Felipe+del+Progreso,+Estado+de+Mexico&output=embed"></iframe>
+
+    <form id="contactForm">
+      <h3>Escríbenos o pide oración</h3>
+      <input type="text" id="nombre" placeholder="Tu nombre" required>
+      <textarea id="mensaje" rows="4" placeholder="Tu mensaje" required></textarea>
+      <button type="submit" class="btn">Enviar por WhatsApp</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© <span id="year"></span> Iglesia Bethel · San Pedro el Alto</p>
+  </footer>
+
+  <div id="lightbox" hidden>
+    <button aria-label="Cerrar">✕</button>
+    <img src="" alt="">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
